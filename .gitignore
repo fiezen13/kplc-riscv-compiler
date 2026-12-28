@@ -1,0 +1,24 @@
+# Build artifacts
+*.o
+*~
+kplc
+kplrun
+*.exe
+*.out
+*.s
+out/
+
+# External tools / binaries
+tools/
+*.jar
+
+# Reports, slides, charts, and local study notes
+*.docx
+*.pdf
+*.pptx
+*.tex
+*.png
+HUONG_DAN.md
+HUONG_DAN_RISCV.md
+PHAN_TICH_THAY_DOI_CODE.md
+SCRIPT_THUYET_TRINH.md
